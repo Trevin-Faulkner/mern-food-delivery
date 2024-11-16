@@ -1,5 +1,6 @@
 export interface IRestaurant {
-    userId: string;
+    ownerId: string;
+    addressId: string;
     restaurantName: string;
     city: string;
     country: string;
